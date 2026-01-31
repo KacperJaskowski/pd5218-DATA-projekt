@@ -14,12 +14,10 @@ HAVING
 COUNT(pt.patient_id) > 30;
 ```
 ## Wynik zapytania 2
-+--------------+-----------------+
-| Rodzaj Testu | Liczba Pacjentw |
-+--------------+-----------------+
-| SNP Array    |              49 |
-| NGS-panel    |              43 |
-+--------------+-----------------+
+| Rodzaj Testu | Liczba Pacjentów |
+| :--- | :---: |
+| SNP Array | 49 |
+| NGS-panel | 43 |
 ## Zapytanie 3 - srednia liczba wariantow testu
 ``` sql
 SELECT 
@@ -33,11 +31,9 @@ GROUP BY
 t.test_type;
 ```
 ## Wynik zapytania 3
-+-------------+--------------------------+
-| Nazwa Testu | Srednia Liczba Wariantow |
-+-------------+--------------------------+
-| NGS-panel   |                   3.5833 |
-| SNP Array   |                   3.0000 |
-| WES         |                   3.4286 |
-| WGS         |                   3.4828 |
-+-------------+--------------------------+
+| Nazwa Testu | Średnia Liczba Wariantów |
+| :--- | :---: |
+| NGS-panel | 3.5833 |
+| SNP Array | 3.0000 |
+| WES | 3.4286 |
+| WGS | 3.4828 |
